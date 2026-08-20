@@ -1,0 +1,11 @@
+# dsh-render-time · 渲染时间估算
+
+## 工具
+
+- `render_time`：渲染时间估算：按参数精确计算，返回详细结果。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-render-time
+```
