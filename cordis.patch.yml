@@ -1,0 +1,3 @@
+- insert:
+    - id: render-time
+      name: 'dsh-render-time'
